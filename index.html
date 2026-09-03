@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELTERO — Luxury Streetwear | Wear Confidence</title>
+  <meta name="description" content="VELTERO is a modern luxury streetwear brand creating premium oversized t-shirts, heavyweight hoodies, jackets, cargo pants, and contemporary essentials. Minimal. Refined. Timeless.">
+  
+  <!-- Remixicon for minimalist luxury icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">VELTERO<span class="logo-dot">.</span></div>
+      <div class="preloader-tagline">WEAR CONFIDENCE</div>
+      <div class="preloader-progress-bar">
+        <div class="preloader-progress-fill" id="preloader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Magnetic Cursor & Glow Ambient Backdrop -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="cursor-ambient-glow" id="cursor-glow"></div>
+
+  <!-- Announcement Bar -->
+  <aside class="announcement-bar" aria-label="Announcement">
+    COMPLIMENTARY EXPRESS SHIPPING ON ORDERS OVER <strong>₹3,000</strong> • LIMITED NEW ARRIVAL DROP NOW LIVE
+  </aside>
+
+  <!-- Sticky Luxury Header -->
+  <header class="header">
+    <div class="container header-container">
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#blog" class="nav-link btn-magnetic">Blog</a>
+        <a href="#lookbook" class="nav-link btn-magnetic">Lookbook</a>
+        <a href="#inspector-3d" class="nav-link btn-magnetic">3D Inspector</a>
+        <a href="#collection" class="nav-link btn-magnetic">Collection</a>
+        <a href="#about" class="nav-link btn-magnetic">Story</a>
+        <a href="#craftsmanship" class="nav-link btn-magnetic">Craftsmanship</a>
+        <a href="#testimonials" class="nav-link btn-magnetic">Reviews</a>
+        <a href="#community" class="nav-link btn-magnetic">Community</a>
+      </nav>
+
+      <a href="#" class="brand-logo btn-magnetic" aria-label="VELTERO Home">
+        VELTERO<span class="logo-dot">.</span>
+        <span class="logo-sweep"></span>
+      </a>
+
+      <div class="header-actions">
+        <label for="currency-select" class="sr-only" style="display:none;">Currency Selector</label>
+        <select id="currency-select" class="currency-select" title="Choose Currency">
+          <option value="INR">₹ INR</option>
+          <option value="USD">$ USD</option>
+          <option value="EUR">€ EUR</option>
+          <option value="GBP">£ GBP</option>
+        </select>
+
+        <button class="header-btn btn-magnetic" onclick="openCartDrawer()" title="Shopping Bag" aria-label="Shopping Bag">
+          <i class="ri-shopping-bag-3-line"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+
+        <div class="mobile-toggle" aria-label="Toggle Mobile Menu" onclick="toggleMobileNav()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-Over Mobile Menu Navigation -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <a href="#" class="brand-logo">VELTERO<span>.</span></a>
+      <button class="mobile-nav-close" onclick="toggleMobileNav()" aria-label="Close Menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#blog" onclick="toggleMobileNav()">Blog</a>
+      <a href="#lookbook" onclick="toggleMobileNav()">Lookbook</a>
+      <a href="#inspector-3d" onclick="toggleMobileNav()">3D Inspector</a>
+      <a href="#collection" onclick="toggleMobileNav()">Collection</a>
+      <a href="#about" onclick="toggleMobileNav()">Story</a>
+      <a href="#craftsmanship" onclick="toggleMobileNav()">Craftsmanship</a>
+      <a href="#testimonials" onclick="toggleMobileNav()">Reviews</a>
+      <a href="#community" onclick="toggleMobileNav()">Community</a>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1600&auto=format&fit=crop" alt="VELTERO Luxury Streetwear Editorial Model" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-container">
+      <div class="hero-content parallax-layer" data-speed="0.15">
+        <div class="hero-tag reveal-up">
+          <span>EST. 2026</span>
+          <span>•</span>
+          <span>LUXURY STREETWEAR</span>
+        </div>
+        <h1 class="hero-title reveal-up" data-delay="100">
+          <span class="hero-title-main">VELTERO</span>
+          <span class="hero-title-sub">Wear Confidence.</span>
+        </h1>
+        <p class="hero-description reveal-up" data-delay="200">
+          Minimal. Refined. Timeless.<br>
+          High-fashion silhouettes engineered with heavyweight fabrics, precision craftsmanship, and quiet authority.
+        </p>
+        <div class="hero-actions reveal-up" data-delay="300">
+          <a href="#collection" class="btn btn-primary btn-magnetic">
+            <span>Shop Collection</span>
+            <i class="ri-arrow-right-line"></i>
+          </a>
+          <a href="#lookbook" class="btn btn-outline btn-magnetic">
+            <span>Explore Lookbook</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Anti-Gravity Floating 3D Garment Showcase Card -->
+      <div class="hero-floating-card anti-gravity-item parallax-layer" data-speed="-0.25">
+        <div class="floating-garment-inner tilt-element">
+          <div class="floating-badge">LIMITED DROP #04</div>
+          <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=800&auto=format&fit=crop" alt="Featured Anti-Gravity Garment">
+          <div class="floating-card-info">
+            <h4>HEAVYWEIGHT HOODIE 500 GSM</h4>
+            <span>₹3,999 • LIMITED TO 150 PIECES</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#collection" class="scroll-down" aria-label="Scroll to collection">
+      <span>EXPLORE</span>
+      <i class="ri-arrow-down-line"></i>
+    </a>
+  </section>
+
+  <!-- Ticker Marquee -->
+  <div class="ticker-section" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-item">MINIMAL • REFINED • TIMELESS</div>
+      <div class="ticker-item">HEAVYWEIGHT COTTON & FLEECE</div>
+      <div class="ticker-item">PRECISION CRAFTSMANSHIP</div>
+      <div class="ticker-item">WEAR CONFIDENCE</div>
+      <div class="ticker-item">LIMITED RELEASE DROPS</div>
+      <!-- Duplicated for continuous infinite marquee -->
+      <div class="ticker-item">MINIMAL • REFINED • TIMELESS</div>
+      <div class="ticker-item">HEAVYWEIGHT COTTON & FLEECE</div>
+      <div class="ticker-item">PRECISION CRAFTSMANSHIP</div>
+      <div class="ticker-item">WEAR CONFIDENCE</div>
+      <div class="ticker-item">LIMITED RELEASE DROPS</div>
+    </div>
+  </div>
+
+  <!-- Blog Section -->
+  <section class="blog-section" id="blog">
+    <div class="container">
+      <div class="blog-section-header">
+        <span class="section-label reveal-up">EDITORIAL JOURNAL</span>
+        <h2 class="section-title reveal-up" data-delay="100">FASHION BLOG & STYLE GUIDES</h2>
+        <p class="section-subtitle reveal-up" data-delay="200">
+          Explore 11 complete luxury style guides, fabric masterclasses, and menswear insights.
+        </p>
+
+        <!-- Category Filters -->
+        <div class="blog-filter-tabs reveal-up" data-delay="300">
+          <button class="blog-filter-btn active btn-magnetic" data-blog-category="all">All Articles (11)</button>
+          <button class="blog-filter-btn btn-magnetic" data-blog-category="Trousers">Trousers & Fits</button>
+          <button class="blog-filter-btn btn-magnetic" data-blog-category="Polos">Polos & Reviews</button>
+          <button class="blog-filter-btn btn-magnetic" data-blog-category="Formal Wear">Formal Wear</button>
+          <button class="blog-filter-btn btn-magnetic" data-blog-category="Summer Style">Summer Style</button>
+          <button class="blog-filter-btn btn-magnetic" data-blog-category="Streetwear">Streetwear & Cargos</button>
+        </div>
+      </div>
+
+      <!-- Featured Lead Article Card -->
+      <div class="blog-featured-lead reveal-up" id="blog-featured-lead">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <!-- Blog Grid Container -->
+      <div class="blog-grid" id="blog-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Horizontal Scroll Lookbook Section -->
+  <section class="lookbook-section" id="lookbook">
+    <div class="lookbook-sticky-wrapper" id="lookbook-sticky">
+      <div class="lookbook-bg-text" id="lookbook-bg-text">AUTOMNE / HIVER 2026</div>
+      <div class="container lookbook-header-container">
+        <span class="section-label">EDITORIAL CAMPAIGN</span>
+        <h2 class="section-title">THE LOOKBOOK</h2>
+        <p class="section-subtitle">Scroll down to explore horizontal campaign stories.</p>
+      </div>
+
+      <div class="lookbook-track-container">
+        <div class="lookbook-track" id="lookbook-track">
+          <!-- Lookbook Card 01 -->
+          <div class="lookbook-card tilt-element">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" alt="Look 01">
+              <span class="lookbook-number">LOOK 01</span>
+            </div>
+            <div class="lookbook-info">
+              <h3>MONOCHROME OVERSIZED SILHOUETTE</h3>
+              <p>500 GSM Heavyweight Terry Fleece • Drop Shoulder Cut</p>
+            </div>
+          </div>
+
+          <!-- Lookbook Card 02 -->
+          <div class="lookbook-card tilt-element">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1000&auto=format&fit=crop" alt="Look 02">
+              <span class="lookbook-number">LOOK 02</span>
+            </div>
+            <div class="lookbook-info">
+              <h3>ARCHITECTURAL CARGO ESSENTIALS</h3>
+              <p>Water-resistant Heavy Canvas • Modular YKK Hardware</p>
+            </div>
+          </div>
+
+          <!-- Lookbook Card 03 -->
+          <div class="lookbook-card tilt-element">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1000&auto=format&fit=crop" alt="Look 03">
+              <span class="lookbook-number">LOOK 03</span>
+            </div>
+            <div class="lookbook-info">
+              <h3>HERITAGE MELTON VARSITY</h3>
+              <p>Italian Wool & Calfskin Trim • Tonal Crest Embroidery</p>
+            </div>
+          </div>
+
+          <!-- Lookbook Card 04 -->
+          <div class="lookbook-card tilt-element">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1000&auto=format&fit=crop" alt="Look 04">
+              <span class="lookbook-number">LOOK 04</span>
+            </div>
+            <div class="lookbook-info">
+              <h3>MINIMALIST URBAN LAYER</h3>
+              <p>100% Organic Heavy Cotton • Hand-Stitched Details</p>
+            </div>
+          </div>
+
+          <!-- Lookbook Card 05 -->
+          <div class="lookbook-card tilt-element">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1578587018452-892bacefd3f2?q=80&w=1000&auto=format&fit=crop" alt="Look 05">
+              <span class="lookbook-number">LOOK 05</span>
+            </div>
+            <div class="lookbook-info">
+              <h3>SIGNATURE ESSENTIALS DROP</h3>
+              <p>Custom Dye Palette • Tailored Tapered Cut</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 3D Garment Inspector Showcase -->
+  <section class="interactive-3d-section" id="inspector-3d">
+    <div class="container">
+      <div class="showcase-3d-grid">
+        <div class="showcase-3d-info reveal-up">
+          <span class="section-label">INTERACTIVE EXPERIENCE</span>
+          <h2 class="section-title">3D GARMENT INSPECTOR</h2>
+          <p class="section-subtitle">
+            Move your cursor or touch over the showcase card below to rotate and inspect garment proportions, specular lighting, and texture in real time.
+          </p>
+
+          <div class="features-3d-list">
+            <div class="feat-3d-item">
+              <i class="ri-3d-cube-line"></i>
+              <div>
+                <h5>360° Real-time Tilt Depth</h5>
+                <p>Calculates perspective vectors dynamically for realistic weight and depth.</p>
+              </div>
+            </div>
+            <div class="feat-3d-item">
+              <i class="ri-sun-line"></i>
+              <div>
+                <h5>Specular Light Sweep</h5>
+                <p>Custom lighting matrix responds dynamically as mouse shifts.</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-magnetic" onclick="openQuickView('prod-2')">Inspect Garment Specs</button>
+        </div>
+
+        <div class="showcase-3d-card-wrap reveal-up" data-delay="200">
+          <div class="interactive-3d-card" id="garment-3d-card">
+            <div class="card-3d-inner">
+              <div class="card-3d-glow"></div>
+              <div class="card-3d-badge">INTERACTIVE 3D</div>
+              <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=1000&auto=format&fit=crop" alt="VELTERO 3D Garment Inspector Hoodie" class="garment-3d-img">
+              <div class="card-3d-details">
+                <h3>VELTERO SIGNATURE HOODIE</h3>
+                <p>500 GSM FLEECE • BLACK EDITION</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection Section -->
+  <section class="collection-section" id="collection">
+    <div class="container">
+      <div class="collection-header">
+        <span class="section-label reveal-up">CATALOGUE</span>
+        <h2 class="section-title reveal-up" data-delay="100">THE ESSENTIALS COLLECTION</h2>
+        <p class="section-subtitle reveal-up" data-delay="200">
+          Designed for modern self-expression. Quality over quantity.
+        </p>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs reveal-up" data-delay="300">
+          <button class="filter-btn active btn-magnetic" data-filter="all">All Pieces</button>
+          <button class="filter-btn btn-magnetic" data-filter="tops">Tops & Fleece</button>
+          <button class="filter-btn btn-magnetic" data-filter="outerwear">Outerwear</button>
+          <button class="filter-btn btn-magnetic" data-filter="bottoms">Bottoms</button>
+          <button class="filter-btn btn-magnetic" data-filter="accessories">Accessories</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Product Cards Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered dynamically by app.js with alternate hover crossfade -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story Section (Sand Editorial Accent) -->
+  <section class="about-section" id="about">
+    <div class="about-bg-pattern"></div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap mask-reveal">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop" alt="VELTERO Urban Streetwear Lifestyle Model" class="about-image-main" loading="lazy">
+        </div>
+        <div class="about-content">
+          <span class="section-label reveal-up">OUR PHILOSOPHY</span>
+          <h2 class="section-title reveal-up" data-delay="100">OUR STORY</h2>
+          <p class="about-text reveal-up" data-delay="200">
+            VELTERO was created with one goal: to redefine modern streetwear through quality, confidence, and timeless design.
+          </p>
+          <p class="about-text reveal-up" data-delay="300">
+            In a world driven by fast-moving trends, we focus on creating premium essentials designed to remain relevant season after season. Every collection reflects craftsmanship, individuality, and contemporary urban culture.
+          </p>
+
+          <!-- Pull Quote -->
+          <blockquote class="pull-quote reveal-up" data-delay="400">
+            <p>"Fashion fades. Identity remains."</p>
+            <span>— VELTERO MANIFESTO</span>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics & Metrics Section -->
+  <section class="stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal-up" data-delay="100">
+          <div class="stat-icon">
+            <i class="ri-scales-3-line"></i>
+          </div>
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="500">0</span><span class="stat-unit">GSM</span>
+          </div>
+          <p class="stat-label">Ultra-Heavy Fleece</p>
+        </div>
+
+        <div class="stat-card reveal-up" data-delay="200">
+          <div class="stat-icon">
+            <i class="ri-leaf-line"></i>
+          </div>
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="100">0</span><span class="stat-unit">%</span>
+          </div>
+          <p class="stat-label">Organic Sourced</p>
+        </div>
+
+        <div class="stat-card reveal-up" data-delay="300">
+          <div class="stat-icon">
+            <i class="ri-user-star-line"></i>
+          </div>
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="24">0</span><span class="stat-unit">K+</span>
+          </div>
+          <p class="stat-label">Global Collectors</p>
+        </div>
+
+        <div class="stat-card reveal-up" data-delay="400">
+          <div class="stat-icon">
+            <i class="ri-shield-check-line"></i>
+          </div>
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="100">0</span><span class="stat-unit">%</span>
+          </div>
+          <p class="stat-label">Zero Fast Fashion</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship Section -->
+  <section class="craftsmanship-section" id="craftsmanship">
+    <div class="container">
+      <div class="craft-grid">
+        <div class="craft-image-container mask-reveal">
+          <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?q=80&w=1200&auto=format&fit=crop" alt="VELTERO Craftsmanship Fabric Close Up" loading="lazy">
+          
+          <!-- Interactive Hotspot Pins -->
+          <div class="hotspot-pin pin-1 active" data-target="craft-1" title="Premium Fabrics"></div>
+          <div class="hotspot-pin pin-2" data-target="craft-2" title="Modern Design"></div>
+          <div class="hotspot-pin pin-3" data-target="craft-3" title="Precision Craftsmanship"></div>
+        </div>
+
+        <div class="craft-features">
+          <span class="section-label reveal-up">CONSTRUCTION</span>
+          <h2 class="section-title reveal-up" data-delay="100">CRAFTSMANSHIP</h2>
+          <p class="section-subtitle reveal-up" data-delay="200" style="margin-bottom: 2rem;">
+            Click the details on the garment to explore our construction pillars.
+          </p>
+
+          <div class="craft-card active reveal-up" data-delay="300" id="craft-1">
+            <div class="craft-icon"><i class="ri-shirt-line"></i></div>
+            <h3>Premium Fabrics</h3>
+            <p>Carefully sourced materials chosen for superior comfort, weight, durability, and long-lasting performance season after season.</p>
+          </div>
+
+          <div class="craft-card reveal-up" data-delay="400" id="craft-2">
+            <div class="craft-icon"><i class="ri-compass-3-line"></i></div>
+            <h3>Modern Design</h3>
+            <p>Clean silhouettes inspired by contemporary fashion, architectural minimalism, and urban culture. Tailored to perfection.</p>
+          </div>
+
+          <div class="craft-card reveal-up" data-delay="500" id="craft-3">
+            <div class="craft-icon"><i class="ri-scissors-line"></i></div>
+            <h3>Precision Craftsmanship</h3>
+            <p>Unwavering attention to every seam, double-needle stitch, custom hardware, and hand-finished detail. Built to endure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collection Banner -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="featured-banner reveal-scale">
+        <div class="featured-bg">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1600&auto=format&fit=crop" alt="VELTERO New Arrival Campaign Dark Monochrome" loading="lazy">
+        </div>
+        <div class="featured-content">
+          <span class="featured-badge">LIMITED RELEASE</span>
+          <h2 class="featured-title">NEW ARRIVAL COLLECTION</h2>
+          <ul class="featured-list">
+            <li>Heavyweight fabrics & luxury draping</li>
+            <li>Modern oversized silhouettes</li>
+            <li>Monochrome editorial palette</li>
+            <li>Built for everyday confidence</li>
+          </ul>
+          <a href="#collection" class="btn btn-primary btn-magnetic">Shop Drop Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Carousel Section -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="section-label reveal-up">REVIEWS</span>
+        <h2 class="section-title reveal-up" data-delay="100">COLLECTOR REVIEWS</h2>
+        <p class="section-subtitle reveal-up" data-delay="200">Read authentic experiences from collectors and fashion enthusiasts worldwide.</p>
+      </div>
+
+      <div class="testimonials-slider-container reveal-up" data-delay="300">
+        <button class="slider-btn prev-btn btn-magnetic" id="slider-prev" aria-label="Previous Testimonial">
+          <i class="ri-arrow-left-s-line"></i>
+        </button>
+
+        <div class="testimonials-track" id="testimonials-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-card active">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"The heavyweight fabric quality is insane. VELTERO hoodies drape better than most high-end luxury fashion houses charging triple."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop" alt="Marcus V.">
+              <div>
+                <h4>Marcus V.</h4>
+                <span>Verified Collector • Tokyo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Clean silhouettes, immaculate stitching, and rapid delivery. The oversized t-shirt has become my daily uniform."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="Julian K.">
+              <div>
+                <h4>Julian K.</h4>
+                <span>Fashion Stylist • Berlin</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Finally a streetwear brand that treats construction seriously. 500 GSM fleece with custom hardware is unbeatable."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=200&auto=format&fit=crop" alt="Elena R.">
+              <div>
+                <h4>Elena R.</h4>
+                <span>Creative Director • London</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="slider-btn next-btn btn-magnetic" id="slider-next" aria-label="Next Testimonial">
+          <i class="ri-arrow-right-s-line"></i>
+        </button>
+      </div>
+
+      <div class="slider-dots" id="slider-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Section -->
+  <section class="community-section" id="community">
+    <div class="container">
+      <div class="community-box reveal-up">
+        <span class="section-label">EXCLUSIVE ACCESS</span>
+        <h2 class="section-title">COMMUNITY</h2>
+        <p class="section-subtitle" style="margin: 0 auto 1.5rem;">
+          Be first to know about new drops, limited releases, exclusive collections, and behind-the-scenes updates.
+        </p>
+
+        <div class="community-features">
+          <div class="community-feature-item">
+            <i class="ri-check-line"></i>
+            <span>Early Access to Drops</span>
+          </div>
+          <div class="community-feature-item">
+            <i class="ri-check-line"></i>
+            <span>Members-Only Editions</span>
+          </div>
+          <div class="community-feature-item">
+            <i class="ri-check-line"></i>
+            <span>Behind-The-Scenes Content</span>
+          </div>
+          <div class="community-feature-item">
+            <i class="ri-check-line"></i>
+            <span>Private Archive Invites</span>
+          </div>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Enter your email address..." required aria-label="Email address for community subscription">
+          <button type="submit" class="btn btn-primary btn-magnetic">Join Inner Circle</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">VELTERO<span>.</span></a>
+          <p class="footer-tagline">Wear Confidence. Modern luxury streetwear built on craftsmanship, quality materials, and clean silhouettes.</p>
+          <div class="social-links">
+            <a href="#" class="social-link btn-magnetic" title="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" class="social-link btn-magnetic" title="TikTok"><i class="ri-tiktok-line"></i></a>
+            <a href="#" class="social-link btn-magnetic" title="X / Twitter"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" class="social-link btn-magnetic" title="Pinterest"><i class="ri-pinterest-line"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Collection</h5>
+          <ul class="footer-links">
+            <li><a href="#collection">Oversized T-Shirt</a></li>
+            <li><a href="#collection">Premium Hoodie</a></li>
+            <li><a href="#collection">Heavyweight Sweatshirt</a></li>
+            <li><a href="#collection">Varsity Jacket</a></li>
+            <li><a href="#collection">Cargo Pants</a></li>
+            <li><a href="#collection">Essential Cap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Brand</h5>
+          <ul class="footer-links">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#craftsmanship">Craftsmanship</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#">Stockists</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Client Service</h5>
+          <ul class="footer-links">
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Garment Care Guide</a></li>
+            <li><a href="#">Size & Fit Guide</a></li>
+            <li><a href="#">Contact Concierge</a></li>
+            <li><a href="#">Terms & Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 VELTERO Ltd. All rights reserved. Designed with editorial excellence.</p>
+        <p>Minimal. Refined. Timeless.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop" onclick="if(event.target === this) closeCartDrawer()">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>Shopping Bag</h3>
+        <button class="close-drawer-btn" onclick="closeCartDrawer()" aria-label="Close Bag">&times;</button>
+      </div>
+      <div class="cart-body" id="cart-body">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <button class="btn btn-primary cart-checkout-btn btn-magnetic" onclick="checkoutSimulator()">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal-backdrop" id="quick-view-modal" onclick="if(event.target === this) closeQuickView()">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="closeQuickView()" aria-label="Close Modal">&times;</button>
+      <div class="modal-image-wrap">
+        <img id="modal-img" src="" alt="Product Detail View">
+      </div>
+      <div class="modal-details">
+        <span class="modal-category" id="modal-category">Category</span>
+        <h2 class="modal-title" id="modal-title">Product Name</h2>
+        <div class="modal-price" id="modal-price">₹0</div>
+        <p class="modal-desc" id="modal-desc">Product description...</p>
+        
+        <div class="size-selector-title">
+          <span>Select Garment Size</span>
+          <a href="#" style="color: var(--accent-gold); text-transform: none; font-weight: normal;">Size Guide</a>
+        </div>
+        <div class="size-options">
+          <button class="size-btn" data-size="S">S</button>
+          <button class="size-btn active" data-size="M">M</button>
+          <button class="size-btn" data-size="L">L</button>
+          <button class="size-btn" data-size="XL">XL</button>
+        </div>
+
+        <p id="modal-specs" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 2rem; border-left: 2px solid var(--accent-gold); padding-left: 0.75rem;">Garment Specs...</p>
+
+        <button class="btn btn-primary btn-magnetic" onclick="addToCartFromModal()">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Luxury Magazine Blog Reader Modal Overlay -->
+  <div class="blog-reader-backdrop" id="blog-reader-modal">
+    <!-- Top Reading Progress Indicator Bar -->
+    <div class="reading-progress-bar" id="reading-progress-bar"></div>
+
+    <header class="reader-header">
+      <div class="reader-header-left">
+        <a href="#" class="brand-logo" onclick="closeBlogReader(); return false;">VELTERO<span>.</span></a>
+        <span class="reader-issue-tag">VELTERO BLOG</span>
+      </div>
+      <div class="reader-header-actions">
+        <button class="reader-share-btn btn-magnetic" onclick="shareCurrentBlog()" title="Share Article">
+          <i class="ri-share-forward-line"></i> <span>Share</span>
+        </button>
+        <button class="reader-close-btn btn-magnetic" onclick="closeBlogReader()" aria-label="Close Article">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="reader-container">
+      <!-- Sticky Table of Contents Sidebar -->
+      <aside class="reader-toc-sidebar" id="reader-toc-sidebar">
+        <div class="toc-header">
+          <i class="ri-list-check-2"></i>
+          <span>TABLE OF CONTENTS</span>
+        </div>
+        <nav class="toc-nav" id="toc-nav">
+          <!-- Dynamically populated from article headings -->
+        </nav>
+
+        <div class="toc-featured-product" id="toc-featured-product">
+          <!-- Featured Product Mini Banner -->
+        </div>
+      </aside>
+
+      <!-- Main Article Body View -->
+      <main class="reader-main-content">
+        <div class="article-meta-header">
+          <div class="article-category-badge" id="reader-category">CATEGORY</div>
+          <h1 class="article-main-title" id="reader-title">Article Title</h1>
+          
+          <div class="article-author-row">
+            <div class="author-avatar"><i class="ri-user-star-line"></i></div>
+            <div class="author-info">
+              <span class="author-name" id="reader-author">Elena Vance</span>
+              <span class="publish-date" id="reader-date">Sept 2026</span>
+            </div>
+            <div class="read-time-pill" id="reader-readtime"><i class="ri-time-line"></i> 8 min read</div>
+          </div>
+        </div>
+
+        <div class="article-hero-wrap">
+          <img id="reader-hero-img" src="" alt="Hero Editorial Fashion Photography">
+          <div class="ai-prompt-tag" id="reader-hero-prompt-tag">
+            <i class="ri-magic-line"></i> <span id="reader-hero-prompt">Hero Image Prompt</span>
+          </div>
+        </div>
+
+        <!-- Article Content Body HTML -->
+        <article class="article-body-content" id="reader-body-content">
+          <!-- HTML injected dynamically -->
+        </article>
+
+        <!-- Image Prompts Showcase Panel -->
+        <div class="image-prompts-panel" id="image-prompts-panel">
+          <h3><i class="ri-camera-lens-line"></i> EDITORIAL AI PHOTOGRAPHY PROMPTS</h3>
+          <div class="prompts-grid">
+            <div class="prompt-card">
+              <h5>Hero Editorial Prompt</h5>
+              <p id="prompt-hero-text"></p>
+            </div>
+            <div class="prompt-card">
+              <h5>Mid-Article Detail Prompt</h5>
+              <p id="prompt-mid-text"></p>
+            </div>
+            <div class="prompt-card">
+              <h5>Product Flat Lay Prompt</h5>
+              <p id="prompt-product-text"></p>
+            </div>
+            <div class="prompt-card">
+              <h5>Social Share Prompt</h5>
+              <p id="prompt-social-text"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related Articles Carousel / Grid -->
+        <div class="related-articles-section">
+          <h3>READ NEXT IN VELTERO BLOG</h3>
+          <div class="related-articles-grid" id="related-articles-grid">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- Article Footer CTA -->
+        <div class="article-footer-cta">
+          <h3>JOIN THE VELTERO VIP INNER CIRCLE</h3>
+          <p>Get exclusive luxury style guides, drop alerts, and private collection invites delivered to your inbox.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to VELTERO Blog VIP!');">
+            <input type="email" class="newsletter-input" placeholder="Enter your email..." required>
+            <button type="submit" class="btn btn-primary btn-magnetic">Subscribe</button>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Database & Application Scripts -->
+  <script src="blogs-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
